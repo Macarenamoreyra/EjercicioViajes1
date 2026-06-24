@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB23E32-4AB1-41BE-AD53-ABD620BC3542}|program viajes\\program viajes.csproj|c:\\users\\macqueen\\onedrive\\escritorio\\programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\program viajes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB23E32-4AB1-41BE-AD53-ABD620BC3542}|program viajes\\program viajes.csproj|solutionrelative:program viajes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77D5D016-CF54-4D57-82AA-FDEE03C69092}|gestion de viajes2026\\gestion de viajes2026.csproj|C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\camion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77D5D016-CF54-4D57-82AA-FDEE03C69092}|gestion de viajes2026\\gestion de viajes2026.csproj|solutionrelative:gestion de viajes2026\\camion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77D5D016-CF54-4D57-82AA-FDEE03C69092}|gestion de viajes2026\\gestion de viajes2026.csproj|C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\furgoneta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77D5D016-CF54-4D57-82AA-FDEE03C69092}|gestion de viajes2026\\gestion de viajes2026.csproj|solutionrelative:gestion de viajes2026\\furgoneta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77D5D016-CF54-4D57-82AA-FDEE03C69092}|gestion de viajes2026\\gestion de viajes2026.csproj|C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\motocicleta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77D5D016-CF54-4D57-82AA-FDEE03C69092}|gestion de viajes2026\\gestion de viajes2026.csproj|solutionrelative:gestion de viajes2026\\motocicleta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77D5D016-CF54-4D57-82AA-FDEE03C69092}|gestion de viajes2026\\gestion de viajes2026.csproj|C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77D5D016-CF54-4D57-82AA-FDEE03C69092}|gestion de viajes2026\\gestion de viajes2026.csproj|solutionrelative:gestion de viajes2026\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77D5D016-CF54-4D57-82AA-FDEE03C69092}|gestion de viajes2026\\gestion de viajes2026.csproj|C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\viaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77D5D016-CF54-4D57-82AA-FDEE03C69092}|gestion de viajes2026\\gestion de viajes2026.csproj|solutionrelative:gestion de viajes2026\\viaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|program viajes||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77D5D016-CF54-4D57-82AA-FDEE03C69092}|gestion de viajes2026\\gestion de viajes2026.csproj|C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\veh\u00EDculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77D5D016-CF54-4D57-82AA-FDEE03C69092}|gestion de viajes2026\\gestion de viajes2026.csproj|solutionrelative:gestion de viajes2026\\veh\u00EDculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{26341fe2-71dd-46fd-bb1b-2e51a92a0d64}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "program viajes",
+              "DocumentMoniker": "C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\program viajes\\program viajes.csproj",
+              "RelativeDocumentMoniker": "program viajes\\program viajes.csproj",
+              "ToolTip": "C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\program viajes\\program viajes.csproj",
+              "RelativeToolTip": "program viajes\\program viajes.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-24T22:29:20.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\program viajes\\Program.cs",
+              "RelativeDocumentMoniker": "program viajes\\Program.cs",
+              "ToolTip": "C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\program viajes\\Program.cs",
+              "RelativeToolTip": "program viajes\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T22:28:57.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Motocicleta.cs",
+              "DocumentMoniker": "C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\Motocicleta.cs",
+              "RelativeDocumentMoniker": "gestion de viajes2026\\Motocicleta.cs",
+              "ToolTip": "C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\Motocicleta.cs",
+              "RelativeToolTip": "gestion de viajes2026\\Motocicleta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T22:27:19.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Furgoneta.cs",
+              "DocumentMoniker": "C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\Furgoneta.cs",
+              "RelativeDocumentMoniker": "gestion de viajes2026\\Furgoneta.cs",
+              "ToolTip": "C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\Furgoneta.cs",
+              "RelativeToolTip": "gestion de viajes2026\\Furgoneta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T22:23:54.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Camion.cs",
+              "DocumentMoniker": "C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\Camion.cs",
+              "RelativeDocumentMoniker": "gestion de viajes2026\\Camion.cs",
+              "ToolTip": "C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\Camion.cs*",
+              "RelativeToolTip": "gestion de viajes2026\\Camion.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T22:20:52.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Viaje.cs",
+              "DocumentMoniker": "C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\Viaje.cs",
+              "RelativeDocumentMoniker": "gestion de viajes2026\\Viaje.cs",
+              "ToolTip": "C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\Viaje.cs",
+              "RelativeToolTip": "gestion de viajes2026\\Viaje.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T22:17:25.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Vehiculo.cs",
+              "DocumentMoniker": "C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\Vehiculo.cs",
+              "RelativeDocumentMoniker": "gestion de viajes2026\\Vehiculo.cs",
+              "ToolTip": "C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\Vehiculo.cs",
+              "RelativeToolTip": "gestion de viajes2026\\Vehiculo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T22:17:01.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Veh\u00EDculo.cs",
+              "DocumentMoniker": "C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\Veh\u00EDculo.cs",
+              "RelativeDocumentMoniker": "gestion de viajes2026\\Veh\u00EDculo.cs",
+              "ToolTip": "C:\\Users\\MacQueen\\OneDrive\\Escritorio\\Programaci\u00F3n ejercicios\\ejercicios2026\\gestion de viajes2026\\gestion de viajes2026\\Veh\u00EDculo.cs",
+              "RelativeToolTip": "gestion de viajes2026\\Veh\u00EDculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T20:59:58.215Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

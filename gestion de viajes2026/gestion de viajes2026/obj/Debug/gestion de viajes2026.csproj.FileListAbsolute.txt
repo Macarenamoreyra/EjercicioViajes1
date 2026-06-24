@@ -1,0 +1,6 @@
+C:\Users\MacQueen\OneDrive\Escritorio\Programación ejercicios\ejercicios2026\gestion de viajes2026\gestion de viajes2026\obj\Debug\gestion de viajes2026.csproj.AssemblyReference.cache
+C:\Users\MacQueen\OneDrive\Escritorio\Programación ejercicios\ejercicios2026\gestion de viajes2026\gestion de viajes2026\obj\Debug\gestion de viajes2026.csproj.CoreCompileInputs.cache
+C:\Users\MacQueen\OneDrive\Escritorio\Programación ejercicios\ejercicios2026\gestion de viajes2026\gestion de viajes2026\bin\Debug\gestion de viajes2026.dll
+C:\Users\MacQueen\OneDrive\Escritorio\Programación ejercicios\ejercicios2026\gestion de viajes2026\gestion de viajes2026\bin\Debug\gestion de viajes2026.pdb
+C:\Users\MacQueen\OneDrive\Escritorio\Programación ejercicios\ejercicios2026\gestion de viajes2026\gestion de viajes2026\obj\Debug\gestion de viajes2026.dll
+C:\Users\MacQueen\OneDrive\Escritorio\Programación ejercicios\ejercicios2026\gestion de viajes2026\gestion de viajes2026\obj\Debug\gestion de viajes2026.pdb
